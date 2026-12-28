@@ -1,41 +1,29 @@
-# Hi 👋 I'm Piyush Senjaliya
+# Piyush Senjaliya
 
-## AI Engineer & Open Source Contributor
+**Full-stack developer · React, TypeScript & AI applications · Ahmedabad, India**
 
-### Tech Stack
+I build web and mobile interfaces and the services behind them. My recent work focuses on retrieval-augmented generation (RAG), conversational AI and tools that help people review their work.
 
-- React.js
-- Node.js
-- Python
-- MongoDB
-- PostgreSQL
-- Vector Databases
+[Portfolio](https://piyush-portfolio-swart.vercel.app/) · [Résumé](https://piyush-portfolio-swart.vercel.app/resume) · [LinkedIn](https://www.linkedin.com/in/piyush-senjaliya-4296b816a/) · [Email](mailto:piyushsenjaliya1999@gmail.com)
 
-### AI Expertise
+## What I build
 
-- RAG Systems
-- AI Agents
-- Agentic AI
-- STT/TTS
-- LLM Applications
+- **[Resuvio AI](https://github.com/piyushh62/Resuvio-AI)** helps candidates compare a résumé with a job description, identify gaps and prepare for interviews.
+- **Pichkoo AI Agent** is my project for building AI agents. I also work with document retrieval, speech recognition and text-to-speech systems.
 
-### Current Projects
+## Selected merged contributions
 
-#### Resuvio AI
-AI Resume Builder & ATS Optimizer
+| Project | What changed |
+| --- | --- |
+| [Fleet #61901](https://github.com/fleetdm/fleet/pull/61901) | Improved keyboard navigation in the actions dropdown. |
+| [Fundlix #469](https://github.com/hpoenixf/fundlix/pull/469) | Added a way to summarize a saved agent run without replaying it. |
+| [ng-elemental #285](https://github.com/AtulFalle/ng-elemental/pull/285) | Built a user profile component with CLI and Storybook support. |
+| [RepoBrain #226](https://github.com/study8677/repobrain/pull/226) | Tested which files literal searches can reach through ripgrep and Git. |
 
-#### Pichkoo AI Agent
-AI Agent Platform
+[Browse all merged pull requests →](https://github.com/pulls?q=is%3Apr+author%3Apiyushh62+is%3Amerged)
 
-### Open Source Goals
+## Tools I use
 
-- 20+ Merged PRs
-- Active OSS Contributor
-- Claude for OSS Program
-
-### Connect
-
-GitHub: github.com/piyushh62
-
-LinkedIn:
-www.linkedin.com/in/piyush-senjaliya
+**Interfaces** — React, React Native, TypeScript, Tailwind CSS<br>
+**Services and data** — Node.js, Express, Python, MongoDB, PostgreSQL, Firebase<br>
+**AI** — Gemini, AWS Bedrock, vector databases, RAG and voice pipelines
